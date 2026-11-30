@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-11-29",
+    "data": "2026-11-30",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,58 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "costela_bovina_mandioca_2026_11_30",
+      "nome": "Costela bovina com mandioca",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_mandioca.jpeg",
+      "galeria": [
+        "/pratos/costela_mandioca.jpeg",
+        "/pratos/costela_mandioca.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo ou tutu à mineira",
+        "Espaguete à carbonara",
+        "Legumes sauté"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "frango_assado_batatas_2026_11_30",
+      "nome": "Frango assado com batatas",
+      "preco": 25.0,
+      "imagem": "/pratos/frango_frito.png",
+      "galeria": [
+        "/pratos/frango_frito.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo ou tutu à mineira",
+        "Espaguete à carbonara",
+        "Legumes sauté"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_11_30",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "feijoada_completa_2026_11_29",
       "nome": "Feijoada completa",
@@ -33,7 +85,7 @@
         "Torresmo",
         "Linguiça toscana assada"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "isca_frango_empanada_2026_11_29",
@@ -55,7 +107,7 @@
         "Couve",
         "Farofa de cebola"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_11_29",
@@ -75,7 +127,7 @@
         "Batata palha",
         "Vinagrete"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "pernil_assado_batatas_2026_11_27",
