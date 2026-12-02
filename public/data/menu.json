@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-01",
+    "data": "2026-12-02",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,59 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "frango_assado_maionese_batatas_2026_12_02",
+      "nome": "Frango assado na maionese com batatas",
+      "preco": 25.0,
+      "imagem": "/pratos/frango_maionese_1.jpg",
+      "galeria": [
+        "/pratos/frango_maionese_1.jpg",
+        "/pratos/frango_maionese_3.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Mandioca temperada",
+        "Lasanha de frango"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costela_bovina_assada_2026_12_02",
+      "nome": "Costela bovina assada",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_bovina.png",
+      "galeria": [
+        "/pratos/costela_bovina.png",
+        "/pratos/costela_bovina.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Mandioca temperada",
+        "Lasanha de frango"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_02",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "file_frango_parmegiana_2026_12_01",
       "nome": "Filé de frango à parmegiana",
@@ -30,7 +83,7 @@
         "Feijão em caldo",
         "Batatas fritas"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "pernil_suino_assado_2026_12_01",
@@ -51,7 +104,7 @@
         "Farofa de bacon",
         "Couve"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_12_01",
@@ -70,7 +123,7 @@
         "Arroz branco",
         "Batata palha"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "costela_bovina_mandioca_2026_11_30",
