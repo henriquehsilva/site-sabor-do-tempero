@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-03",
+    "data": "2026-12-04",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,65 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "estrogonofe_frango_2026_12_04",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Batata palha",
+        "Arroz branco"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costela_bovina_linguica_toscana_2026_12_04",
+      "nome": "Costela bovina com linguiça toscana assada",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_bovina.png",
+      "galeria": [
+        "/pratos/costela_bovina.png",
+        "/pratos/costela_bovina.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Espaguete ao alho e óleo",
+        "Purê gratinado",
+        "Banana frita"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "coxa_recheada_carne_bacon_2026_12_04",
+      "nome": "Coxa recheada com carne e bacon",
+      "preco": 25.0,
+      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+      "galeria": [
+        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+        "/pratos/sobrecoxa_recheado_preview.jpeg",
+        "/pratos/sobrecoxa_recheado_2.jpeg",
+        "/pratos/sobrecoxa_recheado_1.jpeg",
+        "/pratos/sobrecoxa_recheado.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Espaguete ao alho e óleo",
+        "Purê gratinado",
+        "Banana frita",
+        "Salada de alface com tomate"
+      ],
+      "disponivel": true
+    },
     {
       "id": "feijoada_completa_2026_12_03",
       "nome": "Feijoada completa",
@@ -34,7 +93,7 @@
         "Banana frita",
         "Vinagrete"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "frango_frito_alho_oleo_2026_12_03",
@@ -52,7 +111,7 @@
         "Couve",
         "Farofa de bacon"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "pernil_assado_2026_12_03",
@@ -75,7 +134,7 @@
         "Banana frita",
         "Vinagrete"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "frango_assado_maionese_batatas_2026_12_02",
