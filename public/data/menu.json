@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-04",
+    "data": "2026-12-05",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,69 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "feijoada_completa_2026_12_05",
+      "nome": "Feijoada completa",
+      "preco": 25.0,
+      "imagem": "/pratos/feijoada.jpg",
+      "galeria": [
+        "/pratos/feijoada.jpg",
+        "/pratos/feijoada_1.jpg",
+        "/pratos/feijoada_2.jpg",
+        "/pratos/feijoada_3.jpg",
+        "/pratos/feijoada_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Couve",
+        "Farofa de cebola",
+        "Torresmo",
+        "Linguiça toscana assada",
+        "Vinagrete"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costelinha_suina_assada_2026_12_05",
+      "nome": "Costelinha suína assada",
+      "preco": 25.0,
+      "imagem": "/pratos/costelinha_suina_preview_1.jpeg",
+      "galeria": [
+        "/pratos/costelinha_suina_preview_1.jpeg",
+        "/pratos/costelinha_suina_preview.jpeg",
+        "/pratos/costelinha_suina.jpeg",
+        "/pratos/costelinha_suina.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa de cebola",
+        "Couve",
+        "Linguiça toscana assada",
+        "Vinagrete"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_05",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha",
+        "Vinagrete"
+      ],
+      "disponivel": true
+    },
     {
       "id": "estrogonofe_frango_2026_12_04",
       "nome": "Estrogonofe de frango",
@@ -30,7 +93,7 @@
         "Batata palha",
         "Arroz branco"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "costela_bovina_linguica_toscana_2026_12_04",
@@ -48,7 +111,7 @@
         "Purê gratinado",
         "Banana frita"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "coxa_recheada_carne_bacon_2026_12_04",
@@ -70,7 +133,7 @@
         "Banana frita",
         "Salada de alface com tomate"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "feijoada_completa_2026_12_03",
