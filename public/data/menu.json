@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-07",
+    "data": "2026-12-08",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,62 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "frango_parmegiana_2026_12_08",
+      "nome": "Frango à parmegiana",
+      "preco": 25.0,
+      "imagem": "/pratos/file_parmegiana_preview.jpg",
+      "galeria": [
+        "/pratos/file_parmegiana_preview.jpg",
+        "/pratos/file_parmegiana.jpg",
+        "/pratos/file_parmegiana_1.jpg",
+        "/pratos/file_parmegiana_2.jpg",
+        "/pratos/file_parmegiana_3.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Linguine ao alho e óleo",
+        "Mix de legumes"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costela_bovina_mandioca_2026_12_08",
+      "nome": "Costela bovina com mandioca",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_mandioca.jpeg",
+      "galeria": [
+        "/pratos/costela_mandioca.jpeg",
+        "/pratos/costela_mandioca.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa de bacon",
+        "Linguine ao alho e óleo"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_08",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "frango_assado_linguica_toscana_2026_12_07",
       "nome": "Frango assado com linguiça toscana",
@@ -28,7 +84,7 @@
         "Lasanha de frango",
         "Purê gratinado"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "costelinha_suina_assada_2026_12_07",
@@ -47,7 +103,7 @@
         "Lasanha de frango",
         "Purê gratinado"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_12_07",
@@ -66,7 +122,7 @@
         "Arroz branco",
         "Batata palha"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "feijoada_completa_2026_12_05",
