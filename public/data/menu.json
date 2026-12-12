@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-11",
+    "data": "2026-12-12",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,66 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "feijoada_completa_2026_12_12",
+      "nome": "Feijoada completa",
+      "preco": 25.0,
+      "imagem": "/pratos/feijoada.jpg",
+      "galeria": [
+        "/pratos/feijoada.jpg",
+        "/pratos/feijoada_1.jpg",
+        "/pratos/feijoada_2.jpg",
+        "/pratos/feijoada_3.jpg",
+        "/pratos/feijoada_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Torresmo",
+        "Linguiça toscana assada",
+        "Couve",
+        "Farofa de bacon",
+        "Vinagrete"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costela_bovina_assada_2026_12_12",
+      "nome": "Costela bovina assada no forno",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_bovina.png",
+      "galeria": [
+        "/pratos/costela_bovina.png",
+        "/pratos/costela_bovina.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa de bacon",
+        "Couve",
+        "Linguiça toscana assada",
+        "Vinagrete"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_12",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "frango_assado_linguica_toscana_2026_12_11",
       "nome": "Frango assado com linguiça toscana",
@@ -28,7 +88,7 @@
         "Batatas assadas",
         "Quibe assado"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "costelinha_suina_assada_2026_12_11",
@@ -47,7 +107,7 @@
         "Quibe assado",
         "Batatas assadas"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_12_11",
@@ -66,7 +126,7 @@
         "Batata palha",
         "Arroz branco"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "feijoada_completa_2026_12_10",
