@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-15",
+    "data": "2026-12-16",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,27 +14,27 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "file_frango_parmegiana_2026_12_15",
-      "nome": "Filé de frango à parmegiana",
+      "id": "coxa_recheada_bacon_carne_2026_12_16",
+      "nome": "Coxa recheada com bacon e carne",
       "preco": 25.0,
-      "imagem": "/pratos/file_parmegiana_preview.jpg",
+      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
       "galeria": [
-        "/pratos/file_parmegiana_preview.jpg",
-        "/pratos/file_parmegiana.jpg",
-        "/pratos/file_parmegiana_1.jpg",
-        "/pratos/file_parmegiana_2.jpg",
-        "/pratos/file_parmegiana_3.jpg"
+        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+        "/pratos/sobrecoxa_recheado_preview.jpeg",
+        "/pratos/sobrecoxa_recheado_2.jpeg",
+        "/pratos/sobrecoxa_recheado_1.jpeg",
+        "/pratos/sobrecoxa_recheado.jpeg"
       ],
       "itens": [
         "Arroz branco",
         "Feijão em caldo",
-        "Purê gratinado",
-        "Seleta de legumes"
+        "Quibe assado recheado com queijo",
+        "Mandioca temperada"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_15",
+      "id": "estrogonofe_frango_2026_12_16",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
@@ -53,6 +53,64 @@
       "disponivel": true
     },
     {
+      "id": "costelinha_suina_assada_batatas_2026_12_16",
+      "nome": "Costelinha suína assada com batatas",
+      "preco": 25.0,
+      "imagem": "/pratos/costelinha_suina_preview_1.jpeg",
+      "galeria": [
+        "/pratos/costelinha_suina_preview_1.jpeg",
+        "/pratos/costelinha_suina_preview.jpeg",
+        "/pratos/costelinha_suina.jpeg",
+        "/pratos/costelinha_suina.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Quibe assado recheado com queijo",
+        "Mandioca temperada"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "file_frango_parmegiana_2026_12_15",
+      "nome": "Filé de frango à parmegiana",
+      "preco": 25.0,
+      "imagem": "/pratos/file_parmegiana_preview.jpg",
+      "galeria": [
+        "/pratos/file_parmegiana_preview.jpg",
+        "/pratos/file_parmegiana.jpg",
+        "/pratos/file_parmegiana_1.jpg",
+        "/pratos/file_parmegiana_2.jpg",
+        "/pratos/file_parmegiana_3.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Purê gratinado",
+        "Seleta de legumes"
+      ],
+      "disponivel": false
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_15",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": false
+    },
+    {
       "id": "costela_bovina_mandioca_2026_12_15",
       "nome": "Costela bovina com mandioca",
       "preco": 25.0,
@@ -67,7 +125,7 @@
         "Purê gratinado",
         "Seleta de legumes"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "frango_assado_batatas_2026_12_14",
