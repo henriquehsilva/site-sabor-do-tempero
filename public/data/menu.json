@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-16",
+    "data": "2026-12-17",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,27 +14,24 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "coxa_recheada_bacon_carne_2026_12_16",
-      "nome": "Coxa recheada com bacon e carne",
+      "id": "frango_assado_batatas_2026_12_17",
+      "nome": "Frango assado com batatas",
       "preco": 25.0,
-      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+      "imagem": "/pratos/frango_maionese_1.jpg",
       "galeria": [
-        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
-        "/pratos/sobrecoxa_recheado_preview.jpeg",
-        "/pratos/sobrecoxa_recheado_2.jpeg",
-        "/pratos/sobrecoxa_recheado_1.jpeg",
-        "/pratos/sobrecoxa_recheado.jpeg"
+        "/pratos/frango_maionese_1.jpg",
+        "/pratos/frango_maionese_3.jpg"
       ],
       "itens": [
         "Arroz branco",
         "Feijão em caldo",
-        "Quibe assado recheado com queijo",
-        "Mandioca temperada"
+        "Lasanha de frango",
+        "Legumes salteados"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_16",
+      "id": "estrogonofe_frango_2026_12_17",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
@@ -53,6 +50,62 @@
       "disponivel": true
     },
     {
+      "id": "picadinho_carne_bovina_calabresa_2026_12_17",
+      "nome": "Picadinho de carne bovina com calabresa",
+      "preco": 25.0,
+      "imagem": "/pratos/picadinho_cenoura_1.jpg",
+      "galeria": [
+        "/pratos/picadinho_cenoura_1.jpg",
+        "/pratos/picadinho_cenoura.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Legumes salteados",
+        "Lasanha de frango"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "coxa_recheada_bacon_carne_2026_12_16",
+      "nome": "Coxa recheada com bacon e carne",
+      "preco": 25.0,
+      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+      "galeria": [
+        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+        "/pratos/sobrecoxa_recheado_preview.jpeg",
+        "/pratos/sobrecoxa_recheado_2.jpeg",
+        "/pratos/sobrecoxa_recheado_1.jpeg",
+        "/pratos/sobrecoxa_recheado.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Quibe assado recheado com queijo",
+        "Mandioca temperada"
+      ],
+      "disponivel": false
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_16",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": false
+    },
+    {
       "id": "costelinha_suina_assada_batatas_2026_12_16",
       "nome": "Costelinha suína assada com batatas",
       "preco": 25.0,
@@ -69,7 +122,7 @@
         "Quibe assado recheado com queijo",
         "Mandioca temperada"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "file_frango_parmegiana_2026_12_15",
