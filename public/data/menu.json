@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-17",
+    "data": "2026-12-18",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,24 +14,47 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "frango_assado_batatas_2026_12_17",
-      "nome": "Frango assado com batatas",
+      "id": "file_frango_milanesa_2026_12_18",
+      "nome": "Filé de frango à milanesa",
       "preco": 25.0,
-      "imagem": "/pratos/frango_maionese_1.jpg",
+      "imagem": "/pratos/frango_milanesa.jpeg",
       "galeria": [
-        "/pratos/frango_maionese_1.jpg",
-        "/pratos/frango_maionese_3.jpg"
+        "/pratos/frango_milanesa.jpeg",
+        "/pratos/frango_milanesa_1.jpeg",
+        "/pratos/frango_milanesa_2.jpeg"
       ],
       "itens": [
         "Arroz branco",
         "Feijão em caldo",
-        "Lasanha de frango",
-        "Legumes salteados"
+        "Farofa tropical",
+        "Banana à milanesa",
+        "Mandioca frita"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_17",
+      "id": "pernil_assado_2026_12_18",
+      "nome": "Pernil assado",
+      "preco": 25.0,
+      "imagem": "/pratos/pernil_assado_5.jpg",
+      "galeria": [
+        "/pratos/pernil_assado_5.jpg",
+        "/pratos/pernil_assado_1.jpg",
+        "/pratos/pernil_assado_2.jpg",
+        "/pratos/pernil_assado_3.jpg",
+        "/pratos/pernil_assado_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa tropical",
+        "Banana à milanesa",
+        "Mandioca frita"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_18",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
@@ -50,6 +73,42 @@
       "disponivel": true
     },
     {
+      "id": "frango_assado_batatas_2026_12_17",
+      "nome": "Frango assado com batatas",
+      "preco": 25.0,
+      "imagem": "/pratos/frango_maionese_1.jpg",
+      "galeria": [
+        "/pratos/frango_maionese_1.jpg",
+        "/pratos/frango_maionese_3.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Lasanha de frango",
+        "Legumes salteados"
+      ],
+      "disponivel": false
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_17",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": false
+    },
+    {
       "id": "picadinho_carne_bovina_calabresa_2026_12_17",
       "nome": "Picadinho de carne bovina com calabresa",
       "preco": 25.0,
@@ -64,7 +123,7 @@
         "Legumes salteados",
         "Lasanha de frango"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "coxa_recheada_bacon_carne_2026_12_16",
