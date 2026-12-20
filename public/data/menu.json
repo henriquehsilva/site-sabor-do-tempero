@@ -17,6 +17,14 @@
       "id": "chester_assado_batata_rustica_2026_12_20",
       "nome": "Chester assado com batata rústica",
       "preco": 25.0,
+      "imagem": "/pratos/pernil_assado_5.jpg",
+      "galeria": [
+        "/pratos/pernil_assado_5.jpg",
+        "/pratos/pernil_assado_1.jpg",
+        "/pratos/pernil_assado_2.jpg",
+        "/pratos/pernil_assado_3.jpg",
+        "/pratos/pernil_assado_4.jpg"
+      ],
       "itens": [
         "Farofa tropical",
         "Macarronada"
