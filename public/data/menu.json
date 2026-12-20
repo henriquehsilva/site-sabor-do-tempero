@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-19",
+    "data": "2026-12-20",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,52 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "chester_assado_batata_rustica_2026_12_20",
+      "nome": "Chester assado com batata rústica",
+      "preco": 25.0,
+      "itens": [
+        "Farofa tropical",
+        "Macarronada"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costela_bovina_assada_pressao_2026_12_20",
+      "nome": "Costela bovina assada na pressão",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_panela.png",
+      "galeria": [
+        "/pratos/costela_panela.png",
+        "/pratos/costela_panela.jpeg"
+      ],
+      "itens": [
+        "Farofa tropical",
+        "Macarronada",
+        "Arroz branco",
+        "Feijão em caldo"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_20",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "feijoada_completa_2026_12_19",
       "nome": "Feijoada completa",
@@ -33,7 +79,7 @@
         "Banana à milanesa",
         "Farofa de cebola"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "frango_assado_batatas_2026_12_19",
@@ -52,7 +98,7 @@
         "Couve",
         "Banana à milanesa"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_12_19",
@@ -72,7 +118,7 @@
         "Batata palha",
         "Salada vinagrete"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "file_frango_milanesa_2026_12_18",
