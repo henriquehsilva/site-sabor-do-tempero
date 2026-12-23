@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-22",
+    "data": "2026-12-23",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -13,6 +13,64 @@
   },
   "opcoes_do_dia": 3,
   "pratos": [
+    {
+      "id": "isca_frango_empanada_panko_2026_12_23",
+      "nome": "Isca de frango empanada no panko",
+      "preco": 25.0,
+      "imagem": "/pratos/isca_frango_empanada_preview.jpeg",
+      "galeria": [
+        "/pratos/isca_frango_empanada_preview.jpeg",
+        "/pratos/isca_frango_empanada.jpeg",
+        "/pratos/isca_frango_empanada.png",
+        "/pratos/isca_frango_empanada_1.png",
+        "/pratos/isca_frango_empanada_2.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa tropical",
+        "Escondidinho de frango com requeijão"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "costelinha_suina_assada_2026_12_23",
+      "nome": "Costelinha suína assada",
+      "preco": 25.0,
+      "imagem": "/pratos/costelinha_suina_preview_1.jpeg",
+      "galeria": [
+        "/pratos/costelinha_suina_preview_1.jpeg",
+        "/pratos/costelinha_suina_preview.jpeg",
+        "/pratos/costelinha_suina.jpeg",
+        "/pratos/costelinha_suina.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Escondidinho de frango com requeijão",
+        "Farofa tropical"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_23",
+      "nome": "Estrogonofe de frango",
+      "preco": 25.0,
+      "imagem": "/pratos/strogonoff_preview_1.jpg",
+      "galeria": [
+        "/pratos/strogonoff_preview_1.jpg",
+        "/pratos/strogonoff_preview.jpg",
+        "/pratos/strogonoff.jpg",
+        "/pratos/strogonoff_2.jpg",
+        "/pratos/strogonoff_3.jpg",
+        "/pratos/strogonoff_4.jpg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Batata palha"
+      ],
+      "disponivel": true
+    },
     {
       "id": "coxa_frango_recheada_2026_12_22",
       "nome": "Coxa de frango recheada",
@@ -32,7 +90,7 @@
         "Espaguete ao alho e óleo",
         "Seleta de legumes"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "costela_bovina_assada_pressao_2026_12_22",
@@ -50,7 +108,7 @@
         "Espaguete ao alho e óleo",
         "Seleta de legumes"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "estrogonofe_frango_2026_12_22",
@@ -69,7 +127,7 @@
         "Arroz branco",
         "Batata palha"
       ],
-      "disponivel": true
+      "disponivel": false
     },
     {
       "id": "coxinha_asa_assada_batata_rustica_2026_12_21",
