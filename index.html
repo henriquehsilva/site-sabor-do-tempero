@@ -115,7 +115,7 @@
           <line x1="12" y1="8" x2="12" y2="12"/>
           <line x1="12" y1="16" x2="12.01" y2="16"/>
         </svg>
-        <span><strong>Aviso:</strong> não estaremos funcionando de 23 a 28 de dezembro. Retornamos no dia 29.</span>
+        <span><strong>Aviso:</strong> não estaremos funcionando de 23 a 27 de dezembro. Retornamos no dia 28.</span>
       </div>
 
       <h1 class="titulo-dia" id="tituloDia">Cardápio do Dia</h1>
@@ -315,11 +315,11 @@
   <script src="/scripts/tts.js"></script>
 
   <script>
-    // Aviso temporário de recesso: visível de 23 a 28/12/2026.
+    // Aviso temporário de recesso: visível de 23 a 27/12/2026.
     (() => {
       const agora = new Date();
       const inicio = new Date(2026, 11, 23);
-      const fim = new Date(2026, 11, 29);
+      const fim = new Date(2026, 11, 28);
       const aviso = document.getElementById('recessoAlert');
       if (aviso && agora >= inicio && agora < fim) aviso.hidden = false;
     })();
