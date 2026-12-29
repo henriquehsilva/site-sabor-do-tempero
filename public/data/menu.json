@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-28",
+    "data": "2026-12-29",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,7 +14,44 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "estrogonofe_frango_2026_12_28",
+      "id": "costelinha_suina_assada_2026_12_29",
+      "nome": "Costelinha suína assada",
+      "preco": 25.0,
+      "imagem": "/pratos/costelinha_suina_preview_1.jpeg",
+      "galeria": [
+        "/pratos/costelinha_suina_preview_1.jpeg",
+        "/pratos/costelinha_suina_preview.jpeg",
+        "/pratos/costelinha_suina.jpeg",
+        "/pratos/costelinha_suina.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Purê gratinado",
+        "Espaguete ao alho e óleo",
+        "Couve refogada"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "file_frango_milanesa_2026_12_29",
+      "nome": "Filé de frango à milanesa",
+      "preco": 25.0,
+      "imagem": "/pratos/frango_frito.png",
+      "galeria": [
+        "/pratos/frango_frito.png"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Purê gratinado",
+        "Espaguete ao alho e óleo",
+        "Couve refogada"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_29",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
@@ -29,40 +66,6 @@
       "itens": [
         "Arroz branco",
         "Batata palha"
-      ],
-      "disponivel": true
-    },
-    {
-      "id": "frango_assado_batatas_2026_12_28",
-      "nome": "Frango assado com batatas",
-      "preco": 25.0,
-      "imagem": "/pratos/frango_frito.png",
-      "galeria": [
-        "/pratos/frango_frito.png"
-      ],
-      "itens": [
-        "Arroz branco",
-        "Feijão em caldo",
-        "Mandioca temperada",
-        "Farofa tropical"
-      ],
-      "disponivel": true
-    },
-    {
-      "id": "costela_bovina_assada_toscana_2026_12_28",
-      "nome": "Costela bovina assada com linguiça toscana",
-      "preco": 25.0,
-      "imagem": "/pratos/costela_bovina.png",
-      "galeria": [
-        "/pratos/costela_bovina.png",
-        "/pratos/costela_bovina.jpeg"
-      ],
-      "itens": [
-        "Arroz branco",
-        "Feijão em caldo",
-        "Farofa tropical",
-        "Mandioca temperada",
-        "Salada de macarrão"
       ],
       "disponivel": true
     },
