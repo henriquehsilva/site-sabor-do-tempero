@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-29",
+    "data": "2026-12-30",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,28 +14,8 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "costelinha_suina_assada_2026_12_29",
-      "nome": "Costelinha suína assada",
-      "preco": 25.0,
-      "imagem": "/pratos/costelinha_suina_preview_1.jpeg",
-      "galeria": [
-        "/pratos/costelinha_suina_preview_1.jpeg",
-        "/pratos/costelinha_suina_preview.jpeg",
-        "/pratos/costelinha_suina.jpeg",
-        "/pratos/costelinha_suina.png"
-      ],
-      "itens": [
-        "Arroz branco",
-        "Feijão em caldo",
-        "Purê gratinado",
-        "Espaguete ao alho e óleo",
-        "Couve refogada"
-      ],
-      "disponivel": true
-    },
-    {
-      "id": "file_frango_milanesa_2026_12_29",
-      "nome": "Filé de frango à milanesa",
+      "id": "frango_assado_maionese_batatas_2026_12_30",
+      "nome": "Frango assado na maionese com batatas",
       "preco": 25.0,
       "imagem": "/pratos/frango_frito.png",
       "galeria": [
@@ -44,14 +24,32 @@
       "itens": [
         "Arroz branco",
         "Feijão em caldo",
-        "Purê gratinado",
-        "Espaguete ao alho e óleo",
-        "Couve refogada"
+        "Quibe assado",
+        "Farofa de cenoura",
+        "Mandioca temperada"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_29",
+      "id": "costela_bovina_pressao_2026_12_30",
+      "nome": "Costela bovina na pressão",
+      "preco": 25.0,
+      "imagem": "/pratos/costela_panela.png",
+      "galeria": [
+        "/pratos/costela_panela.png",
+        "/pratos/costela_panela.jpeg"
+      ],
+      "itens": [
+        "Arroz branco",
+        "Feijão em caldo",
+        "Farofa de cenoura",
+        "Quibe assado",
+        "Mandioca temperada"
+      ],
+      "disponivel": true
+    },
+    {
+      "id": "estrogonofe_frango_2026_12_30",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
