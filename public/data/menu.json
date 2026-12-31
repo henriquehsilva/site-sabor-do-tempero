@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-30",
+    "data": "2026-12-31",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,42 +14,48 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "frango_assado_maionese_batatas_2026_12_30",
-      "nome": "Frango assado na maionese com batatas",
+      "id": "coxa_recheada_2026_12_31",
+      "nome": "Coxa recheada",
       "preco": 25.0,
-      "imagem": "/pratos/frango_frito.png",
+      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
       "galeria": [
-        "/pratos/frango_frito.png"
+        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+        "/pratos/sobrecoxa_recheado_preview.jpeg",
+        "/pratos/sobrecoxa_recheado_2.jpeg",
+        "/pratos/sobrecoxa_recheado_1.jpeg",
+        "/pratos/sobrecoxa_recheado.jpeg"
       ],
       "itens": [
         "Arroz branco",
-        "Feijão em caldo",
-        "Quibe assado",
-        "Farofa de cenoura",
-        "Mandioca temperada"
+        "Feijão tropeiro",
+        "Macarrão tropical",
+        "Batata-doce assada no alecrim"
       ],
       "disponivel": true
     },
     {
-      "id": "costela_bovina_pressao_2026_12_30",
-      "nome": "Costela bovina na pressão",
+      "id": "pernil_assado_2026_12_31",
+      "nome": "Pernil assado",
       "preco": 25.0,
-      "imagem": "/pratos/costela_panela.png",
+      "imagem": "/pratos/pernil_assado_3.jpg",
       "galeria": [
-        "/pratos/costela_panela.png",
-        "/pratos/costela_panela.jpeg"
+        "/pratos/pernil_assado_3.jpg",
+        "/pratos/pernil_assado.jpg",
+        "/pratos/pernil_assado_1.jpg",
+        "/pratos/pernil_assado_2.jpg",
+        "/pratos/pernil_assado_4.jpg",
+        "/pratos/pernil_assado_5.jpg"
       ],
       "itens": [
         "Arroz branco",
-        "Feijão em caldo",
-        "Farofa de cenoura",
-        "Quibe assado",
-        "Mandioca temperada"
+        "Feijão tropeiro",
+        "Macarrão tropical",
+        "Batata-doce assada no alecrim"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_30",
+      "id": "estrogonofe_frango_2026_12_31",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
