@@ -1,7 +1,7 @@
 {
   "meta": {
     "titulo_dia": "Cardápio do Dia",
-    "data": "2026-12-31",
+    "data": "2027-01-01",
     "flags": {
       "mostrar_itens_prato": true,
       "mostrar_sessao_sobre": true,
@@ -14,48 +14,48 @@
   "opcoes_do_dia": 3,
   "pratos": [
     {
-      "id": "coxa_recheada_2026_12_31",
-      "nome": "Coxa recheada",
+      "id": "costelinha_suina_frita_2027_01_01",
+      "nome": "Costelinha suína frita ao alho e óleo",
       "preco": 25.0,
-      "imagem": "/pratos/sobrecoxa_recheado_preview_1.jpeg",
+      "imagem": "/pratos/costelinha.jpg",
       "galeria": [
-        "/pratos/sobrecoxa_recheado_preview_1.jpeg",
-        "/pratos/sobrecoxa_recheado_preview.jpeg",
-        "/pratos/sobrecoxa_recheado_2.jpeg",
-        "/pratos/sobrecoxa_recheado_1.jpeg",
-        "/pratos/sobrecoxa_recheado.jpeg"
+        "/pratos/costelinha.jpg",
+        "/pratos/costelinha_1.jpg",
+        "/pratos/costelinha_2.jpg",
+        "/pratos/costelinha_3.jpg"
       ],
       "itens": [
+        "Banana à milanesa",
+        "Farofa de bacon",
+        "Batata rústica",
         "Arroz branco",
-        "Feijão tropeiro",
-        "Macarrão tropical",
-        "Batata-doce assada no alecrim"
+        "Feijão em caldo"
       ],
       "disponivel": true
     },
     {
-      "id": "pernil_assado_2026_12_31",
-      "nome": "Pernil assado",
+      "id": "isca_frango_empanada_panko_2027_01_01",
+      "nome": "Isca de frango empanada no panko",
       "preco": 25.0,
-      "imagem": "/pratos/pernil_assado_3.jpg",
+      "imagem": "/pratos/isca_frango_empanada_preview.jpeg",
       "galeria": [
-        "/pratos/pernil_assado_3.jpg",
-        "/pratos/pernil_assado.jpg",
-        "/pratos/pernil_assado_1.jpg",
-        "/pratos/pernil_assado_2.jpg",
-        "/pratos/pernil_assado_4.jpg",
-        "/pratos/pernil_assado_5.jpg"
+        "/pratos/isca_frango_empanada_preview.jpeg",
+        "/pratos/isca_frango_empanada.jpeg",
+        "/pratos/isca_frango_empanada.png",
+        "/pratos/isca_frango_empanada_1.png",
+        "/pratos/isca_frango_empanada_2.png"
       ],
       "itens": [
+        "Banana à milanesa",
+        "Farofa tropical",
+        "Batata rústica",
         "Arroz branco",
-        "Feijão tropeiro",
-        "Macarrão tropical",
-        "Batata-doce assada no alecrim"
+        "Feijão em caldo"
       ],
       "disponivel": true
     },
     {
-      "id": "estrogonofe_frango_2026_12_31",
+      "id": "estrogonofe_frango_2027_01_01",
       "nome": "Estrogonofe de frango",
       "preco": 25.0,
       "imagem": "/pratos/strogonoff_preview_1.jpg",
